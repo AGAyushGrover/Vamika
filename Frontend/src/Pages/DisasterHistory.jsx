@@ -60,7 +60,7 @@ export default function DisasterHistory() {
   const [selectedCountry, setSelectedCountry] = useState("USA");
 
   return (
-        <div className="min-h-screen bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 p-10 text-white">
+    <div className="min-h-screen bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 p-10 text-white">
       {/* Navigation Bar */}
       <nav className="bg-opacity-90 backdrop-blur-md p-4 rounded-lg flex justify-between items-center shadow-lg">
         <div className="flex items-center space-x-6">
@@ -74,7 +74,7 @@ export default function DisasterHistory() {
             Data Source: EM-DAT 🌍
           </a>
         </div>
-        <Link 
+        <Link
           to="/" className="p-3 rounded-full bg-white text-blue-600 hover:bg-gray-200 transition shadow-md">
           <Home size={28} className="text-red-600" />
         </Link>
